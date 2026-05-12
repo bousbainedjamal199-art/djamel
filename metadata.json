@@ -1,0 +1,6 @@
+{
+  "name": "PDE Solver 2D",
+  "description": "Calculates and compares exact and numerical solutions for the 2D Poisson equation on a rectangular domain with support for custom source functions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
